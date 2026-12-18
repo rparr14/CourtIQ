@@ -1,0 +1,16 @@
+{
+  "season": "2021-22",
+  "nba_games": 1230,
+  "included_games": 1225,
+  "excluded_games": 5,
+  "checkpoint_observations": 7350,
+  "checkpoints": [
+    "End Q1",
+    "Halftime",
+    "End Q3",
+    "5 min left",
+    "2 min left",
+    "1 min left"
+  ],
+  "scope": "retrospective associations, not live model probabilities"
+}

@@ -1,0 +1,35 @@
+{
+  "season": "2021-22",
+  "all_games": 1230,
+  "all_home_wins": 669,
+  "all_home_win_rate": 0.5439024390243903,
+  "cohort_games": 1073,
+  "cohort_home_win_rate": 0.5424044734389561,
+  "rules": [
+    {
+      "comparison": "Season-to-date win percentage",
+      "games": 1057,
+      "tied_games_excluded": 16,
+      "advantaged_team_win_rate": 0.6215704824976348
+    },
+    {
+      "comparison": "Win percentage in previous 5 games",
+      "games": 836,
+      "tied_games_excluded": 237,
+      "advantaged_team_win_rate": 0.6100478468899522
+    },
+    {
+      "comparison": "Average scoring margin in previous 10 games",
+      "games": 1066,
+      "tied_games_excluded": 7,
+      "advantaged_team_win_rate": 0.6322701688555347
+    },
+    {
+      "comparison": "Calendar rest days",
+      "games": 544,
+      "tied_games_excluded": 529,
+      "advantaged_team_win_rate": 0.5496323529411765
+    }
+  ],
+  "status": "Exploratory training-season analysis, not held-out evaluation"
+}

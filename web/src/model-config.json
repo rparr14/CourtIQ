@@ -1,0 +1,28 @@
+{
+  "version": "prior-margin-time-v1",
+  "margin_coefficient": 0.09299999999999999,
+  "regulation_seconds": 2880,
+  "formula": "logit(p_live) = logit(p_pregame) * sqrt(seconds_remaining/2880) + beta * home_margin / sqrt(seconds_remaining/2880)",
+  "training_cutoff": "2022-03-01",
+  "training_games": 916,
+  "training_states": 5496,
+  "validation_games": 309,
+  "validation_states": 1854,
+  "validation_with_prior": {
+    "brier": 0.11802385342446525,
+    "log_loss": 0.35779170371271285,
+    "winner_accuracy": 0.8268608414239482
+  },
+  "validation_margin_only": {
+    "brier": 0.12554628946389354,
+    "log_loss": 0.37744487112629554,
+    "winner_accuracy": 0.8149946062567421
+  },
+  "margin_only_coefficient": 0.09599999999999997,
+  "limits": "Experimental. Six regulation checkpoints, 2021\u201322 season; chronological game-separated split. Retrospective corrected feed, not an as-published replay. Training priors are Elo; website priors are frozen ESPN Matchup Predictor estimates. Current-season calibration, overtime and possession/foul/injury effects are not validated. No 2025\u201326 final-test data used.",
+  "source_sha256": {
+    "data\\cleaned\\2021-22-timeline\\checkpoints.parquet": "4f4f7e6e01303f5b3c75b0e419a6412e15f1fab474e3fa20793894b14436d533",
+    "data\\features\\2021-22-player\\elo_predictions.parquet": "b06ab82588dae6ee77bbb9ba41974a1b914a5db3b7052b0e0fd9e9d8fa0662a1",
+    "data\\cleaned\\2021-22\\games.parquet": "f8cdf836e10fee396069e44159c1cb27a6e7f5b74e1546ae1ad8deb7ef4a4a7c"
+  }
+}

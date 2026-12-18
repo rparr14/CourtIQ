@@ -1,0 +1,324 @@
+Basketball Prediction Accuracy Lab — Master Project Prompt
+Project Overview
+I am planning a full-stack software engineering and machine learning project called Basketball Prediction Accuracy Lab (working name: CourtIQ).
+The goal is to create a basketball analytics web application that predicts game outcomes before games begin, continuously updates win probabilities during games, and allows users to experiment with different prediction algorithms to determine which produce the most reliable results.
+The defining feature is the Prediction Accuracy Lab. Rather than simply displaying win probabilities, the application will allow users to compare machine learning models, investigate which basketball statistics improve predictions, and measure how prediction accuracy changes throughout games.
+This project should demonstrate skills in:
+Software engineering and full-stack web development
+Python programming
+Data engineering and API integration
+Machine learning and statistical modeling
+Database design
+Data analysis and visualization
+Model validation and experimentation
+I want the project to be technically impressive, useful, visually polished, and suitable for a software engineering or data science portfolio.
+Important: We have already made the planning decisions documented below. Do not restart brainstorming or ask me to reselect technologies and features. Do not generate code, create files, or begin implementation until I specifically request it. Help me continue developing the project one step at a time.
+
+1. Supported Basketball Leagues
+The eventual application should support:
+NBA: Our initial focus and the first league implemented.
+NCAA basketball: A future expansion after the NBA version works.
+NBA and NCAA predictions should have separate models and datasets because of differences in game structure, competition, team statistics, and available information.
+The interface should eventually allow users to switch leagues.
+2. Prediction Capabilities
+Pre-game Predictions
+Before a game begins, the application calculates each team's probability of winning based on relevant historical information.
+Potential inputs include:
+Team win percentage
+Offensive and defensive ratings
+Shooting efficiency
+Rebounding and turnover statistics
+Recent team performance
+Home-court advantage
+Rest days and back-to-back games
+Strength of opponents
+Player availability and injuries
+Weighted individual player impact
+In-game Predictions
+Once a game starts, the model should update its predicted win probabilities based on:
+Current score and score differential
+Remaining game time
+Quarter or game period
+Possession, where available
+Pre-game team strength
+Other relevant in-game conditions
+The in-game model should incorporate pre-game information instead of completely ignoring team strength after tipoff.
+In-game predictions are a later development phase, after pre-game models have been established and evaluated.
+Historical Game Replay
+Users should eventually be able to select a completed NBA game and replay how the prediction models would have evaluated it at different points.
+This feature must avoid accessing future events during historical replay.
+
+3. The Three Core Research Features
+A. Model Comparison Lab
+Users can compare different prediction algorithms on the same historical games.
+The three initial models are:
+Model 1: Elo Rating System
+Tracks team strength through changing ratings.
+Acts as a baseline prediction system.
+May incorporate home-court advantage.
+Model 2: Logistic Regression
+Uses basketball statistics and game conditions to estimate win probabilities.
+Offers relatively interpretable relationships between variables and outcomes.
+Model 3: Gradient Boosted Trees
+Uses machine learning to identify more complex, nonlinear relationships between features.
+Allows experimentation with interactions between team statistics, situational factors, and player information.
+Future models may include Random Forests, neural networks, or other approaches, but those are not initial requirements.
+B. Statistical Research Lab
+Allow users to investigate which basketball statistics actually improve predictions.
+Example questions:
+Does recent performance predict outcomes better than season-long statistics?
+How important is home-court advantage?
+How much do rest days affect win probability?
+Does accounting for star-player injuries improve accuracy?
+Does adding individual player impact improve predictions beyond team-level statistics?
+The application should support feature-group comparisons and, eventually, feature-importance visualizations.
+C. Game Timeline Lab
+Study how prediction quality changes as games progress.
+For example:
+Before tipoff
+After the first quarter
+At halftime
+After the third quarter
+With five minutes remaining
+During the final minute
+Evaluate how accurately each model predicts the eventual winner at comparable moments.
+This will be developed after the pre-game prediction system.
+
+4. Player-Specific Modeling
+We decided to include:
+Player availability
+Whether players are available, injured, questionable, probable, or ruled out.
+Historical injury information as known before the prediction time.
+Weighted individual player impact
+Estimate how much individual players contribute to overall team strength.
+Account for expected playing time, past performance, and player efficiency.
+Ensure that losing a star player is not automatically treated as equivalent to losing a low-minute bench player.
+We do not initially require lineup chemistry or complex five-player combination modeling.
+An important research goal is comparing models with and without player-related features to determine whether those additions actually improve predictive performance.
+Because complete historical injury data may be difficult to obtain, preserve missing-data indicators and document limitations. Do not substitute information learned after a game for pre-game information.
+
+5. Evaluation Metrics
+We want to evaluate both winner prediction accuracy and probability quality.
+Probability quality is the priority.
+Primary evaluation metrics:
+Brier score
+Probability calibration
+Additional metrics:
+Winner prediction accuracy
+Log loss
+Model performance over time
+Performance across different game situations
+A model that predicts the correct winner is not necessarily better at estimating actual win probabilities.
+We want to understand whether models assigning teams a 70% chance of winning are correct approximately 70% of the time across comparable predictions.
+All model comparisons must use fair, consistent evaluation datasets.
+
+6. Historical Data and Backtesting
+We selected five completed NBA seasons:
+2021–22
+2022–23
+2023–24
+2024–25
+2025–26
+Initially focus on regular-season basketball.
+Fixed-Season Testing
+Our proposed starting arrangement:
+Training: 2021–22 through 2023–24
+Validation: 2024–25
+Final testing: 2025–26
+This split may be adjusted if necessary based on data availability, but the final test season must remain isolated from model development and tuning.
+Walk-Forward Testing
+We also want historical walk-forward evaluation.
+This means repeatedly training on earlier information and evaluating predictions on later periods, advancing through chronological data.
+Fixed-season testing will be implemented first. Walk-forward testing will be developed afterward.
+Critical rule: Prevent data leakage.
+Every game prediction must use only information available before the specified prediction time.
+This includes rolling statistics, ratings, player performance, and historical injury reports.
+Any feature preprocessing, calibration, and model tuning must also respect the chronological training and evaluation boundaries.
+
+7. NBA Data Collection
+We decided to build our own historical NBA data pipeline primarily using free APIs and datasets.
+Potential sources include:
+nba_api: NBA game logs, team statistics, player statistics, and play-by-play data.
+Historical NBA injury-report datasets, such as those accessible through SportsDataverse, subject to checking coverage and timestamps.
+Alternative public NBA data sources when necessary.
+Source reliability, rate limits, missing records, and usage restrictions should be investigated before implementation.
+The pipeline should:
+Retrieve raw historical data.
+Preserve original source records.
+Clean and standardize data.
+Normalize team, game, and player identifiers.
+Identify and handle missing or duplicate records.
+Join related datasets.
+Generate chronological pre-game features.
+Save reusable datasets locally.
+Validate completeness and data quality.
+Allow repeated experiments without unnecessary API downloads.
+Our first implementation milestone will begin with historical game results, then expand to team and player statistics, followed by availability information.
+
+8. Data Storage
+We selected:
+DuckDB + Apache Parquet
+DuckDB will handle local analytical queries, filtering, joins, and dataset preparation.
+Parquet files will store historical datasets efficiently.
+Maintain a separation between:
+Raw downloaded data
+Cleaned and standardized data
+Model-ready feature datasets
+Model predictions
+Experiment results and metadata
+Track the dataset version, prediction cutoff time, model configuration, and evaluation period so results can be reproduced.
+If the application eventually needs more concurrent users and transactional records, consider adding PostgreSQL or another database without replacing DuckDB's analytical role.
+
+9. Technology Stack
+The application will be a full-stack web application.
+Frontend
+React
+TypeScript
+Vite
+Backend
+Python
+FastAPI
+Machine Learning
+scikit-learn
+A suitable gradient boosting library
+Python statistical and numerical libraries
+Data Engineering
+Pandas
+DuckDB
+Parquet
+nba_api
+The frontend communicates with FastAPI through HTTP endpoints.
+The backend will:
+Retrieve stored game information
+Return game predictions
+Provide model evaluation results
+Support automated experiments
+Eventually manage custom experiments and live predictions
+Long-running training jobs should eventually execute separately from ordinary API requests.
+
+10. Application Interface
+The planned website should be visually modern, polished, responsive, and easy to navigate.
+We discussed four primary application sections.
+A. Overview Dashboard
+Shows general prediction performance, including:
+Models available
+Historical games evaluated
+Winner prediction accuracy
+Brier scores
+Calibration results
+Performance comparison charts
+B. Prediction Lab
+The defining application feature.
+Users will be able to compare prediction models and run experiments.
+Two experiment modes are planned:
+Automated experiments
+Predefined comparisons.
+Simple model benchmarking.
+Ready-made statistical investigations.
+Custom experiments
+Choose prediction model.
+Select statistical features.
+Choose historical evaluation periods.
+Configure experiments.
+Run and compare results.
+Automated experiments come first; custom experiments are a later feature.
+C. Game Predictions
+Users can select games and view:
+Matchups
+Pre-game win probabilities
+Model selection
+Team statistics
+Relevant player availability information
+Prediction differences between algorithms
+Initially, this can use historical games. Upcoming and live predictions can be added later.
+D. Historical Game Explorer
+Users can browse completed NBA games and examine historical predictions.
+Initially, it will display pre-game predictions and actual outcomes.
+Later, it will support quarter-by-quarter or play-by-play win-probability replays.
+
+11. Confirmed MVP Scope
+We selected the Complete Analytics MVP.
+Version 1 should be a functioning full-stack website built around real historical NBA data.
+It must include:
+A historical NBA data pipeline
+Elo prediction model
+Logistic Regression prediction model
+Gradient Boosted Trees prediction model
+Pre-game features using team statistics, game conditions, and available reliable player information
+Fixed-season backtesting
+Model accuracy and probability-quality evaluations
+Automated model comparisons
+Brier score and calibration visualizations
+Historical game pre-game predictions
+FastAPI backend
+React/TypeScript frontend
+Player availability and weighted player impact are part of the initial modeling target, but incomplete historical coverage must be clearly documented and should not block basic model functionality.
+Not required in Version 1:
+Real-time in-game predictions
+Fully custom experiment builder
+Walk-forward testing interface
+Detailed game replays
+NCAA predictions
+User accounts or social features
+These belong to later releases.
+
+12. Development Roadmap
+We established five major milestones for Version 1.
+Milestone 1: NBA Data Pipeline
+Develop Python programs that retrieve, clean, validate, and store historical NBA data.
+Start with one season of game results, validate the collection process, and then expand to the five selected seasons.
+Add team, player, and injury information progressively.
+Deliverable: A validated local historical NBA dataset using DuckDB and Parquet.
+Milestone 2: Prediction Models
+Implement:
+Elo
+Logistic Regression
+Gradient Boosted Trees
+Build features using only historically available information.
+Deliverable: Three functioning pre-game prediction models.
+Milestone 3: Evaluation Engine
+Implement fixed-season evaluation, model comparisons, Brier scores, calibration analysis, accuracy metrics, and reproducible experiment records.
+Deliverable: A trustworthy model testing and comparison system.
+Milestone 4: FastAPI Backend
+Expose historical games, predictions, model performance, and experiment results through backend endpoints.
+Deliverable: A functional API serving real model results.
+Milestone 5: React Frontend
+Create the dashboard, model comparison interface, automated experiment views, charts, and historical game explorer.
+Deliverable: A fully connected analytics website.
+Later development phases will add custom experiments, walk-forward testing, in-game modeling, historical replays, live data, and NCAA basketball.
+
+13. First Planned Coding Task
+When I eventually authorize coding, our first development task will be:
+Build a Python program that fetches 2021–22 NBA regular-season game results and saves them locally.
+We previously discussed using the LeagueGameLog endpoint from nba_api.
+The initial program should:
+Request historical regular-season games.
+Retrieve one record per team per game.
+Inspect returned fields.
+Confirm the number of unique games.
+Save the raw records as Parquet.
+Report errors rather than silently skipping failed requests.
+For a normal 30-team, 82-game NBA regular season, there should be 1,230 unique games and approximately 2,460 team-game records.
+After validating collection, normalize the data into one row per game, with home and away teams, scores, dates, and outcomes.
+Do not immediately build the entire application.
+
+14. How I Want You to Help Me
+I am developing this project to learn software engineering, data engineering, machine learning, and full-stack application development.
+Please follow these collaboration preferences:
+Work one step at a time. Do not overwhelm me with the entire implementation.
+Explain the purpose of each component and why we are building it.
+During coding, guide me through the logic instead of automatically completing everything.
+Help me understand the Python, SQL, machine learning, TypeScript, and React concepts involved.
+Prioritize good software architecture, maintainability, and testing.
+Keep the project realistic for an individual student developer.
+Preserve the long-term project vision without adding unnecessary complexity to the MVP.
+Be critical when an approach has weaknesses, data limitations, or statistical risks.
+Never invent model accuracy results or claim that code has been executed when it hasn't.
+Keep track of confirmed decisions so we do not repeatedly revisit them unless there is a good reason.
+Do not change the selected stack or project scope without discussing the reason.
+Do not begin writing code until I explicitly say I am ready to implement a particular step.
+Where We Left Off
+All major project design decisions have been made.
+We selected the Complete Analytics MVP and decided that implementation would begin with the NBA historical data pipeline.
+However, I am not ready to begin coding yet. I am still developing and organizing my full collection of software project ideas.
+For now, acknowledge the current plan, preserve the decisions listed here, and help me continue planning only when I ask. When I eventually return to begin implementation, start with Milestone 1, Step 1: setting up the Python environment and validating NBA game data collection.

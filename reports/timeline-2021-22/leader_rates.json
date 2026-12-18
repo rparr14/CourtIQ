@@ -1,0 +1,272 @@
+[
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"1\u20133",
+    "games":222,
+    "wins":171,
+    "leader_win_rate":0.7702702703,
+    "lower_95":0.7106182215,
+    "upper_95":0.8207279743
+  },
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"4\u20136",
+    "games":194,
+    "wins":189,
+    "leader_win_rate":0.9742268041,
+    "lower_95":0.9410955228,
+    "upper_95":0.9889420998
+  },
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"7\u20139",
+    "games":129,
+    "wins":127,
+    "leader_win_rate":0.984496124,
+    "lower_95":0.9452333689,
+    "upper_95":0.9957379296
+  },
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"10\u201314",
+    "games":224,
+    "wins":224,
+    "leader_win_rate":1.0,
+    "lower_95":0.9831397725,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"15+",
+    "games":423,
+    "wins":423,
+    "leader_win_rate":1.0,
+    "lower_95":0.9910002678,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"1\u20133",
+    "games":196,
+    "wins":146,
+    "leader_win_rate":0.7448979592,
+    "lower_95":0.679569261,
+    "upper_95":0.8008115397
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"4\u20136",
+    "games":186,
+    "wins":169,
+    "leader_win_rate":0.9086021505,
+    "lower_95":0.8585157529,
+    "upper_95":0.9421523464
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"7\u20139",
+    "games":159,
+    "wins":155,
+    "leader_win_rate":0.9748427673,
+    "lower_95":0.9371079544,
+    "upper_95":0.9901743305
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"10\u201314",
+    "games":210,
+    "wins":210,
+    "leader_win_rate":1.0,
+    "lower_95":0.9820359492,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"15+",
+    "games":423,
+    "wins":423,
+    "leader_win_rate":1.0,
+    "lower_95":0.9910002678,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"1\u20133",
+    "games":188,
+    "wins":115,
+    "leader_win_rate":0.6117021277,
+    "lower_95":0.540464029,
+    "upper_95":0.6784667499
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"4\u20136",
+    "games":213,
+    "wins":174,
+    "leader_win_rate":0.8169014085,
+    "lower_95":0.7595061632,
+    "upper_95":0.8630685083
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"7\u20139",
+    "games":172,
+    "wins":155,
+    "leader_win_rate":0.9011627907,
+    "lower_95":0.8474255227,
+    "upper_95":0.937372334
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"10\u201314",
+    "games":206,
+    "wins":199,
+    "leader_win_rate":0.9660194175,
+    "lower_95":0.9315323608,
+    "upper_95":0.9834441223
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"15+",
+    "games":411,
+    "wins":411,
+    "leader_win_rate":1.0,
+    "lower_95":0.9907399351,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"1\u20133",
+    "games":322,
+    "wins":173,
+    "leader_win_rate":0.5372670807,
+    "lower_95":0.4826875661,
+    "upper_95":0.5909678861
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"4\u20136",
+    "games":289,
+    "wins":182,
+    "leader_win_rate":0.6297577855,
+    "lower_95":0.5727248132,
+    "upper_95":0.6833864639
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"7\u20139",
+    "games":252,
+    "wins":174,
+    "leader_win_rate":0.6904761905,
+    "lower_95":0.6308961141,
+    "upper_95":0.7443362679
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"10\u201314",
+    "games":202,
+    "wins":158,
+    "leader_win_rate":0.7821782178,
+    "lower_95":0.7202789759,
+    "upper_95":0.8335453152
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"15+",
+    "games":105,
+    "wins":87,
+    "leader_win_rate":0.8285714286,
+    "lower_95":0.7452274604,
+    "upper_95":0.8887221462
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"1\u20133",
+    "games":229,
+    "wins":146,
+    "leader_win_rate":0.6375545852,
+    "lower_95":0.5734990442,
+    "upper_95":0.6970713273
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"4\u20136",
+    "games":185,
+    "wins":117,
+    "leader_win_rate":0.6324324324,
+    "lower_95":0.5609195027,
+    "upper_95":0.6985574168
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"7\u20139",
+    "games":173,
+    "wins":140,
+    "leader_win_rate":0.8092485549,
+    "lower_95":0.7442355345,
+    "upper_95":0.8608262011
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"10\u201314",
+    "games":232,
+    "wins":206,
+    "leader_win_rate":0.8879310345,
+    "lower_95":0.8408597686,
+    "upper_95":0.9223648184
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"15+",
+    "games":381,
+    "wins":372,
+    "leader_win_rate":0.9763779528,
+    "lower_95":0.9557219901,
+    "upper_95":0.9875235768
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"1\u20133",
+    "games":253,
+    "wins":153,
+    "leader_win_rate":0.604743083,
+    "lower_95":0.5433642945,
+    "upper_95":0.6629886839
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"4\u20136",
+    "games":227,
+    "wins":139,
+    "leader_win_rate":0.6123348018,
+    "lower_95":0.5475863604,
+    "upper_95":0.6733444908
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"7\u20139",
+    "games":207,
+    "wins":138,
+    "leader_win_rate":0.6666666667,
+    "lower_95":0.5999273619,
+    "upper_95":0.7273327528
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"10\u201314",
+    "games":272,
+    "wins":218,
+    "leader_win_rate":0.8014705882,
+    "lower_95":0.7500120688,
+    "upper_95":0.8445323506
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"15+",
+    "games":242,
+    "wins":228,
+    "leader_win_rate":0.9421487603,
+    "lower_95":0.9052497419,
+    "upper_95":0.9652299609
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"Exactly 10 points",
+    "games":49,
+    "wins":49,
+    "leader_win_rate":1.0,
+    "lower_95":0.9273021808,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"1 min left",
+    "lead_bin":"Exactly 5 points",
+    "games":56,
+    "wins":56,
+    "leader_win_rate":1.0,
+    "lower_95":0.9358060633,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"Exactly 10 points",
+    "games":48,
+    "wins":48,
+    "leader_win_rate":1.0,
+    "lower_95":0.9258998703,
+    "upper_95":1.0
+  },
+  {
+    "checkpoint":"2 min left",
+    "lead_bin":"Exactly 5 points",
+    "games":60,
+    "wins":53,
+    "leader_win_rate":0.8833333333,
+    "lower_95":0.7782121198,
+    "upper_95":0.9423227936
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"Exactly 10 points",
+    "games":40,
+    "wins":38,
+    "leader_win_rate":0.95,
+    "lower_95":0.8349612263,
+    "upper_95":0.9861793326
+  },
+  {
+    "checkpoint":"5 min left",
+    "lead_bin":"Exactly 5 points",
+    "games":64,
+    "wins":52,
+    "leader_win_rate":0.8125,
+    "lower_95":0.7002563944,
+    "upper_95":0.8893535683
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"Exactly 10 points",
+    "games":54,
+    "wins":39,
+    "leader_win_rate":0.7222222222,
+    "lower_95":0.5910955707,
+    "upper_95":0.8238317235
+  },
+  {
+    "checkpoint":"End Q1",
+    "lead_bin":"Exactly 5 points",
+    "games":104,
+    "wins":69,
+    "leader_win_rate":0.6634615385,
+    "lower_95":0.5682662727,
+    "upper_95":0.7470113614
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"Exactly 10 points",
+    "games":50,
+    "wins":42,
+    "leader_win_rate":0.84,
+    "lower_95":0.7148578394,
+    "upper_95":0.9166257932
+  },
+  {
+    "checkpoint":"End Q3",
+    "lead_bin":"Exactly 5 points",
+    "games":68,
+    "wins":43,
+    "leader_win_rate":0.6323529412,
+    "lower_95":0.5135563564,
+    "upper_95":0.7369953486
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"Exactly 10 points",
+    "games":52,
+    "wins":39,
+    "leader_win_rate":0.75,
+    "lower_95":0.6179354206,
+    "upper_95":0.8476684614
+  },
+  {
+    "checkpoint":"Halftime",
+    "lead_bin":"Exactly 5 points",
+    "games":76,
+    "wins":50,
+    "leader_win_rate":0.6578947368,
+    "lower_95":0.5459589782,
+    "upper_95":0.7546367318
+  }
+]

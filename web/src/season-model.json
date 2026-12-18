@@ -1,0 +1,195 @@
+{
+  "version": "2026-27-multifactor-v1",
+  "season": "2026\u201327",
+  "featureNames": [
+    "pregame_strength",
+    "score_time",
+    "possession",
+    "quarter_fouls",
+    "player_foul_trouble",
+    "current_lineup_strength",
+    "out_rotation_impact",
+    "uncertain_rotation_minutes",
+    "current_shooting",
+    "free_throw_shooting",
+    "possession_unknown",
+    "lineup_unknown",
+    "injury_unknown"
+  ],
+  "means": [
+    0.22294412967007202,
+    0.1474348847039705,
+    0.009035089677071284,
+    -0.015191086761887346,
+    0.04094359739821431,
+    0.020451288873705557,
+    0.09326001530049546,
+    0.0,
+    -0.0019516816190721866,
+    -0.0028534140972523276,
+    0.15,
+    0.08269230769230769,
+    0.1346153846153846
+  ],
+  "scales": [
+    0.1438149899757972,
+    76.1829991030511,
+    0.3997962412331027,
+    1.0347024893981647,
+    0.3849542753918463,
+    0.7818814655466984,
+    1.3001653672643065,
+    1.0,
+    0.05125966714766379,
+    0.04249798847040991,
+    0.35707142142713916,
+    0.2754165752833827,
+    0.3413122951788289
+  ],
+  "coefficients": [
+    0.2509641401178771,
+    1.38874759635722,
+    0.06409597172932933,
+    -0.018823788508750116,
+    -0.09884033945245722,
+    0.09291201362449923,
+    0.2963893053473203,
+    0.0,
+    0.2574912376014853,
+    0.1685317882984796,
+    -0.0033847406814034487,
+    -0.256545014246829,
+    -0.04376029591565231
+  ],
+  "intercept": -0.1076869838010409,
+  "calibration": {
+    "slope": 0.930023231152664,
+    "intercept": 0.016340582000579727,
+    "method": "Regularized Platt scaling on separate chronological games"
+  },
+  "splits": {
+    "train": {
+      "games": 52,
+      "states": 1040,
+      "first_date": "2026-10-20",
+      "last_date": "2026-10-30"
+    },
+    "calibration": {
+      "games": 34,
+      "states": 680,
+      "first_date": "2026-10-31",
+      "last_date": "2026-11-04"
+    },
+    "test": {
+      "games": 21,
+      "states": 420,
+      "first_date": "2026-11-05",
+      "last_date": "2026-11-08"
+    }
+  },
+  "test": {
+    "brier": 0.13709933670818766,
+    "log_loss": 0.4239578202963572,
+    "winner_accuracy": 0.7738095238095238,
+    "mean_predicted_home_win": 0.471455253947782,
+    "observed_home_win": 0.47619047619047616
+  },
+  "test_uncalibrated": {
+    "brier": 0.13594019471645055,
+    "log_loss": 0.41845219881623175,
+    "winner_accuracy": 0.7761904761904762,
+    "mean_predicted_home_win": 0.4669323232721314,
+    "observed_home_win": 0.47619047619047616
+  },
+  "test_old_model": {
+    "brier": 0.09746523845414679,
+    "log_loss": 0.30176436344272567,
+    "winner_accuracy": 0.8523809523809524,
+    "mean_predicted_home_win": 0.49267408484082764,
+    "observed_home_win": 0.47619047619047616
+  },
+  "brier_difference_bootstrap_95pct": [
+    -0.0001565840905113924,
+    0.08394041356770585
+  ],
+  "reliability": [
+    {
+      "range": [
+        0,
+        0.2
+      ],
+      "states": 78,
+      "games": 11,
+      "predicted": 0.1001233506430632,
+      "observed": 0.0
+    },
+    {
+      "range": [
+        0.2,
+        0.4
+      ],
+      "states": 123,
+      "games": 16,
+      "predicted": 0.3021587825122421,
+      "observed": 0.3008130081300813
+    },
+    {
+      "range": [
+        0.4,
+        0.6
+      ],
+      "states": 78,
+      "games": 13,
+      "predicted": 0.4889588512002821,
+      "observed": 0.48717948717948717
+    },
+    {
+      "range": [
+        0.6,
+        0.8
+      ],
+      "states": 53,
+      "games": 13,
+      "predicted": 0.701616310311387,
+      "observed": 0.7735849056603774
+    },
+    {
+      "range": [
+        0.8,
+        1
+      ],
+      "states": 88,
+      "games": 11,
+      "predicted": 0.883086366122479,
+      "observed": 0.9545454545454546
+    }
+  ],
+  "coverage": {
+    "possession_known": 0.85,
+    "lineup_known": 0.8666666666666667,
+    "injury_known": 0.8095238095238095
+  },
+  "training_data_sha256": "db7a89d4e72d497facca7df940f5587fbf18a995081cd172bd384a4afbd66b6b",
+  "limitations": [
+    "Provisional current-season calibration, not a guarantee of calibrated future predictions.",
+    "Early season sample; correlated states within each game. Final evaluation is separated by game and date.",
+    "Retrospective provider feed may include corrections; not an as-published replay.",
+    "Player strength uses earlier-date box-score production, not causal player impact.",
+    "Substitution reconstruction and possession inference can be missing. No possession is invented when ambiguous.",
+    "Historical injuries use reports published by scheduled tipoff. Live injury lists can differ in coverage and timing.",
+    "Regulation only; overtime uses the previous explicitly experimental fallback.",
+    "No 2025\u201326 final-test data used."
+  ],
+  "baselineCalibration": {
+    "slope": 1.2297758926445304,
+    "intercept": -0.4775915727323903,
+    "test": {
+      "brier": 0.09651391193351382,
+      "log_loss": 0.2939084986865919,
+      "winner_accuracy": 0.8547619047619047,
+      "mean_predicted_home_win": 0.4419869663748122,
+      "observed_home_win": 0.47619047619047616
+    },
+    "status": "Provisional current-season recalibration; not established calibration accuracy"
+  }
+}

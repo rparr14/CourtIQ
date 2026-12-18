@@ -1,0 +1,38 @@
+[
+  {
+    "checkpoint":"End Q1",
+    "games":1225,
+    "tied_games":55,
+    "games_with_leader":1170
+  },
+  {
+    "checkpoint":"Halftime",
+    "games":1225,
+    "tied_games":24,
+    "games_with_leader":1201
+  },
+  {
+    "checkpoint":"End Q3",
+    "games":1225,
+    "tied_games":25,
+    "games_with_leader":1200
+  },
+  {
+    "checkpoint":"5 min left",
+    "games":1225,
+    "tied_games":35,
+    "games_with_leader":1190
+  },
+  {
+    "checkpoint":"2 min left",
+    "games":1225,
+    "tied_games":51,
+    "games_with_leader":1174
+  },
+  {
+    "checkpoint":"1 min left",
+    "games":1225,
+    "tied_games":33,
+    "games_with_leader":1192
+  }
+]

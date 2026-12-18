@@ -1,0 +1,209 @@
+[
+  {
+    "advantage_bin":"(-inf, -0.2]",
+    "games":198,
+    "home_wins":61,
+    "home_win_rate":0.3080808081,
+    "lower_95":0.2479341368,
+    "upper_95":0.3755327147,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-0.2, -0.1]",
+    "games":161,
+    "home_wins":69,
+    "home_win_rate":0.4285714286,
+    "lower_95":0.3546723609,
+    "upper_95":0.5057996334,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-0.1, 0.0]",
+    "games":190,
+    "home_wins":103,
+    "home_win_rate":0.5421052632,
+    "lower_95":0.4711285209,
+    "upper_95":0.6114131609,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.0, 0.1]",
+    "games":185,
+    "home_wins":107,
+    "home_win_rate":0.5783783784,
+    "lower_95":0.5063344516,
+    "upper_95":0.6472335211,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.1, 0.2]",
+    "games":143,
+    "home_wins":85,
+    "home_win_rate":0.5944055944,
+    "lower_95":0.5124809186,
+    "upper_95":0.6713908586,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.2, inf]",
+    "games":196,
+    "home_wins":157,
+    "home_win_rate":0.8010204082,
+    "lower_95":0.7395806572,
+    "upper_95":0.8508874103,
+    "feature":"prior_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-inf, -0.4]",
+    "games":183,
+    "home_wins":70,
+    "home_win_rate":0.3825136612,
+    "lower_95":0.3152008333,
+    "upper_95":0.4546575254,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-0.4, -0.2]",
+    "games":118,
+    "home_wins":57,
+    "home_win_rate":0.4830508475,
+    "lower_95":0.3948535347,
+    "upper_95":0.5723169174,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-0.2, 0.0]",
+    "games":328,
+    "home_wins":171,
+    "home_win_rate":0.5213414634,
+    "lower_95":0.4673465237,
+    "upper_95":0.5748422975,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.0, 0.2]",
+    "games":160,
+    "home_wins":93,
+    "home_win_rate":0.58125,
+    "lower_95":0.5037778324,
+    "upper_95":0.6549121609,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.2, 0.4]",
+    "games":173,
+    "home_wins":118,
+    "home_win_rate":0.6820809249,
+    "lower_95":0.6093788847,
+    "upper_95":0.7468724176,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(0.4, inf]",
+    "games":111,
+    "home_wins":73,
+    "home_win_rate":0.6576576577,
+    "lower_95":0.5654420347,
+    "upper_95":0.7393259503,
+    "feature":"last5_win_pct_advantage"
+  },
+  {
+    "advantage_bin":"(-inf, -10.0]",
+    "games":163,
+    "home_wins":57,
+    "home_win_rate":0.3496932515,
+    "lower_95":0.280711244,
+    "upper_95":0.4255967663,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(-10.0, -5.0]",
+    "games":173,
+    "home_wins":75,
+    "home_win_rate":0.4335260116,
+    "lower_95":0.3619169306,
+    "upper_95":0.5080230702,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(-5.0, 0.0]",
+    "games":192,
+    "home_wins":85,
+    "home_win_rate":0.4427083333,
+    "lower_95":0.3742572234,
+    "upper_95":0.5134070121,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(0.0, 5.0]",
+    "games":197,
+    "home_wins":131,
+    "home_win_rate":0.6649746193,
+    "lower_95":0.596465566,
+    "upper_95":0.7271727922,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(5.0, 10.0]",
+    "games":203,
+    "home_wins":122,
+    "home_win_rate":0.6009852217,
+    "lower_95":0.5323480657,
+    "upper_95":0.6658713833,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(10.0, inf]",
+    "games":145,
+    "home_wins":112,
+    "home_win_rate":0.7724137931,
+    "lower_95":0.6976598942,
+    "upper_95":0.8331062017,
+    "feature":"last10_avg_margin_advantage"
+  },
+  {
+    "advantage_bin":"(-inf, -2.0]",
+    "games":56,
+    "home_wins":23,
+    "home_win_rate":0.4107142857,
+    "lower_95":0.2916677429,
+    "upper_95":0.5412240315,
+    "feature":"rest_days_advantage"
+  },
+  {
+    "advantage_bin":"(-2.0, -0.5]",
+    "games":175,
+    "home_wins":87,
+    "home_win_rate":0.4971428571,
+    "lower_95":0.423925646,
+    "upper_95":0.5704828094,
+    "feature":"rest_days_advantage"
+  },
+  {
+    "advantage_bin":"(-0.5, 0.5]",
+    "games":529,
+    "home_wins":294,
+    "home_win_rate":0.5557655955,
+    "lower_95":0.5131724715,
+    "upper_95":0.5975546483,
+    "feature":"rest_days_advantage"
+  },
+  {
+    "advantage_bin":"(0.5, 2.0]",
+    "games":305,
+    "home_wins":175,
+    "home_win_rate":0.5737704918,
+    "lower_95":0.5176920251,
+    "upper_95":0.6280138013,
+    "feature":"rest_days_advantage"
+  },
+  {
+    "advantage_bin":"(2.0, inf]",
+    "games":8,
+    "home_wins":3,
+    "home_win_rate":0.375,
+    "lower_95":0.1368442858,
+    "upper_95":0.6942576054,
+    "feature":"rest_days_advantage"
+  }
+]

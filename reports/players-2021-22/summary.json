@@ -1,0 +1,27 @@
+{
+  "season": "2021-22",
+  "games": 1230,
+  "shared_analysis_games": 624,
+  "rules": [
+    {
+      "factor": "Baseline player production advantage",
+      "games": 624,
+      "wins": 373,
+      "advantaged_team_win_rate": 0.5977564102564102
+    },
+    {
+      "factor": "Availability-adjusted production advantage",
+      "games": 624,
+      "wins": 378,
+      "advantaged_team_win_rate": 0.6057692307692307
+    },
+    {
+      "factor": "Recent form change advantage",
+      "games": 623,
+      "wins": 297,
+      "advantaged_team_win_rate": 0.4767255216693419
+    }
+  ],
+  "prediction_cutoff": "midnight Eastern on game day",
+  "status": "Pre-game features and exploratory frequencies only; no trained probability model"
+}
